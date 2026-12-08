@@ -1,0 +1,20 @@
+{
+  "name": "lex4",
+  "package": "lex4",
+  "version": "1.0.0",
+  "title": "مكتبة lex4 — مكتبة lex4 للغة APL للغة APL",
+  "description": "مكتبة lex4 للغة APL. كلمات عربية للغة APL تلف حزمة lex4.",
+  "entry": "lex4_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lex4"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lex4"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lex4"
+}
